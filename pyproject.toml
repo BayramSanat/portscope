@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "portscope"
+version = "1.0.0"
+description = "Fast, dependency-free TCP port scanner with banner grabbing, TLS inspection and security findings."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Bayram Sanat" }]
+requires-python = ">=3.9"
+keywords = ["security", "port-scanner", "network", "pentest", "recon"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Security",
+    "Environment :: Console",
+]
+
+[project.scripts]
+portscope = "portscope.cli:main"
+
+[tool.setuptools]
+packages = ["portscope"]

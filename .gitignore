@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.env
+# scan results you generate locally
+*-report.html
+*.json
+*.csv
+!examples/sample-report.html
+!examples/sample-report.json
