@@ -62,6 +62,14 @@ def _progress(done, total, stream=sys.stderr):
 
 
 def main(argv=None) -> int:
+    # Windows uses cp1252 when output is piped, which can't print the table symbols
+    for stream in (sys.stdout, sys.stderr):
+        if (getattr(stream, "encoding", "") or "").lower().replace("-", "") != "utf8":
+            try:
+                stream.reconfigure(encoding="utf-8", errors="replace")
+            except (AttributeError, ValueError):
+                pass
+
     args = build_parser().parse_args(argv)
     color = not args.no_color and sys.stdout.isatty() and os.environ.get("NO_COLOR") is None
     if os.name == "nt" and color:
