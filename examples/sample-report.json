@@ -1,0 +1,99 @@
+{
+  "started": "2026-12-07T09:31:55+00:00",
+  "duration": 0.21,
+  "ports_scanned": 6,
+  "hosts": [
+    {
+      "ip": "127.0.0.1",
+      "hostname": "",
+      "open_ports": [
+        {
+          "port": 2121,
+          "service": "ftp",
+          "banner": "220 (vsFTPd 3.0.3)",
+          "tls": {},
+          "findings": [
+            {
+              "severity": "high",
+              "message": "FTP sends credentials in cleartext; check for anonymous login."
+            }
+          ]
+        },
+        {
+          "port": 2222,
+          "service": "ssh",
+          "banner": "SSH-2.0-OpenSSH_7.4",
+          "tls": {},
+          "findings": [
+            {
+              "severity": "medium",
+              "message": "Old OpenSSH version; may allow username enumeration (CVE-2018-15473)."
+            }
+          ]
+        },
+        {
+          "port": 2323,
+          "service": "telnet",
+          "banner": "Ubuntu 18.04 LTS / login:",
+          "tls": {},
+          "findings": [
+            {
+              "severity": "high",
+              "message": "Telnet is unencrypted; replace it with SSH."
+            }
+          ]
+        },
+        {
+          "port": 3306,
+          "service": "mysql",
+          "banner": "mysql 5.7.33-log",
+          "tls": {},
+          "findings": [
+            {
+              "severity": "medium",
+              "message": "Database port reachable over the network; restrict by firewall."
+            }
+          ]
+        },
+        {
+          "port": 6379,
+          "service": "redis",
+          "banner": "Redis (no auth)",
+          "tls": {},
+          "findings": [
+            {
+              "severity": "critical",
+              "message": "Redis answered PING without authentication."
+            }
+          ]
+        },
+        {
+          "port": 8080,
+          "service": "http",
+          "banner": "HTTP/1.0 200 OK | Apache/2.4.41 (Ubuntu) | PHP/7.4.3 | \"Admin Panel - Login\"",
+          "tls": {},
+          "findings": [
+            {
+              "severity": "low",
+              "message": "Header discloses software version: Apache/2.4.41 (Ubuntu)"
+            },
+            {
+              "severity": "low",
+              "message": "Header discloses software version: PHP/7.4.3"
+            }
+          ]
+        }
+      ],
+      "closed": 0,
+      "filtered": 0
+    }
+  ],
+  "tool": "portscope 1.0.0",
+  "summary": {
+    "critical": 1,
+    "high": 2,
+    "medium": 2,
+    "low": 2,
+    "info": 0
+  }
+}

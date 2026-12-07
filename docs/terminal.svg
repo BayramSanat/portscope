@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="404" viewBox="0 0 900 404">
+<rect width="900" height="404" rx="10" fill="#161b22" stroke="#30363d"/>
+<rect width="900" height="34" rx="10" fill="#21262d"/><rect y="24" width="900" height="10" fill="#21262d"/>
+<circle cx="20" cy="17" r="6" fill="#ff5f56"/><circle cx="40" cy="17" r="6" fill="#ffbd2e"/><circle cx="60" cy="17" r="6" fill="#27c93f"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf3" xml:space="preserve" style="white-space:pre">
+<text x="82" y="22" fill="#7d8590">$ portscope 127.0.0.1 -p lab -q</text>
+<text x="18" y="56"><tspan font-weight="bold">▸&#160;127.0.0.1</tspan>&#160;&#160;<tspan fill="#7d8590">6&#160;open&#160;|&#160;0&#160;closed&#160;|&#160;0&#160;filtered</tspan></text>
+<text x="18" y="76"><tspan fill="#7d8590">&#160;&#160;PORT&#160;&#160;&#160;&#160;&#160;&#160;SERVICE&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;DETAILS</tspan></text>
+<text x="18" y="96">&#160;&#160;<tspan fill="#3fb950">2121/tcp&#160;&#160;</tspan>ftp&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;220&#160;(vsFTPd&#160;3.0.3)</text>
+<text x="18" y="116">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;<tspan font-weight="bold" fill="#ff7b72">[HIGH]</tspan>&#160;FTP&#160;sends&#160;credentials&#160;in&#160;cleartext;&#160;check&#160;for&#160;anonymous&#160;login.</text>
+<text x="18" y="136">&#160;&#160;<tspan fill="#3fb950">2222/tcp&#160;&#160;</tspan>ssh&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;SSH-2.0-OpenSSH_7.4</text>
+<text x="18" y="156">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;<tspan fill="#e3b341">[MEDIUM]</tspan>&#160;Old&#160;OpenSSH&#160;version;&#160;may&#160;allow&#160;username&#160;enumeration&#160;(CVE-2018-15473).</text>
+<text x="18" y="176">&#160;&#160;<tspan fill="#3fb950">2323/tcp&#160;&#160;</tspan>telnet&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;Ubuntu&#160;18.04&#160;LTS&#160;/&#160;login:</text>
+<text x="18" y="196">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;<tspan font-weight="bold" fill="#ff7b72">[HIGH]</tspan>&#160;Telnet&#160;is&#160;unencrypted;&#160;replace&#160;it&#160;with&#160;SSH.</text>
+<text x="18" y="216">&#160;&#160;<tspan fill="#3fb950">3306/tcp&#160;&#160;</tspan>mysql&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;mysql&#160;5.7.33-log</text>
+<text x="18" y="236">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;<tspan fill="#e3b341">[MEDIUM]</tspan>&#160;Database&#160;port&#160;reachable&#160;over&#160;the&#160;network;&#160;restrict&#160;by&#160;firewall.</text>
+<text x="18" y="256">&#160;&#160;<tspan fill="#3fb950">6379/tcp&#160;&#160;</tspan>redis&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;Redis&#160;(no&#160;auth)</text>
+<text x="18" y="276">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;<tspan fill="#ffffff" font-weight="bold" style="paint-order:stroke" stroke="#da3633" stroke-width="5">[CRITICAL]</tspan>&#160;Redis&#160;answered&#160;PING&#160;without&#160;authentication.</text>
+<text x="18" y="296">&#160;&#160;<tspan fill="#3fb950">8080/tcp&#160;&#160;</tspan>http&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;HTTP/1.0&#160;200&#160;OK&#160;|&#160;Apache/2.4.41&#160;(Ubuntu)&#160;|&#160;PHP/7.4.3&#160;|&#160;&quot;Admin&#160;Panel&#160;-&#160;Login&quot;</text>
+<text x="18" y="316">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;<tspan fill="#79c0ff">[LOW]</tspan>&#160;Header&#160;discloses&#160;software&#160;version:&#160;Apache/2.4.41&#160;(Ubuntu)</text>
+<text x="18" y="336">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;<tspan fill="#79c0ff">[LOW]</tspan>&#160;Header&#160;discloses&#160;software&#160;version:&#160;PHP/7.4.3</text>
+<text x="18" y="356"></text>
+<text x="18" y="376"><tspan font-weight="bold">Scanned&#160;1&#160;host(s)&#160;×&#160;6&#160;port(s)&#160;in&#160;0.21s&#160;-&#160;1&#160;host(s)&#160;with&#160;6&#160;open&#160;port(s)</tspan></text>
+<text x="18" y="396">Findings:&#160;<tspan fill="#ffffff" font-weight="bold" style="paint-order:stroke" stroke="#da3633" stroke-width="5">1&#160;critical</tspan>&#160;&#160;<tspan font-weight="bold" fill="#ff7b72">2&#160;high</tspan>&#160;&#160;<tspan fill="#e3b341">2&#160;medium</tspan>&#160;&#160;<tspan fill="#79c0ff">2&#160;low</tspan></text>
+</g></svg>
